@@ -1,0 +1,12 @@
+services:
+  yt-rag:
+    build: .
+    image: yt-rag:latest
+    container_name: yt-rag
+    ports:
+      - "8501:8501"
+    env_file:
+      - /etc/yt-rag.env
+    volumes:
+      - ./indexes:/app/indexes
+    restart: unless-stopped

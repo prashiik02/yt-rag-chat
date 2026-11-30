@@ -1,0 +1,9 @@
+.git
+.venv
+myenv
+__pycache__
+*.pyc
+.streamlit/secrets.toml
+.env
+indexes
+*.ipynb
