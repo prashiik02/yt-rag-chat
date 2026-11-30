@@ -1,4 +1,5 @@
 .venv/
+myenv/
 __pycache__/
 *.pyc
 .streamlit/secrets.toml
@@ -7,4 +8,5 @@ __pycache__/
 .vscode/
 *.faiss
 *.pkl
+indexes/
 .ipynb_checkpoints/

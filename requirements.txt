@@ -1,9 +1,14 @@
-streamlit
-youtube-transcript-api
-langchain
-langchain-core
-langchain-community
-langchain-huggingface
-langchain-google-genai
-sentence-transformers
-faiss-cpu
+# Direct dependencies, as ranges: allow bug-fix updates, block breaking major versions.
+# Use this for development (pip install -r requirements.txt).
+# For an exact, reproducible deploy use requirements.lock.txt instead
+# (pip install -r requirements.lock.txt) - it pins every package to the tested version.
+streamlit>=1.40,<2
+youtube-transcript-api>=1.2,<2
+langchain-core>=1.0,<2
+langchain-community>=0.4,<1
+langchain-huggingface>=1.0,<2
+langchain-google-genai>=3.0,<5
+sentence-transformers>=3.0,<6
+faiss-cpu>=1.8,<2
+requests>=2.31,<3
+pydantic>=2.7,<3
